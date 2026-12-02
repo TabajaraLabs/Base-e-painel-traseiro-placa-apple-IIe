@@ -80,7 +80,7 @@ As sapatas das primeiras tentativas se soltaram por ficarem isoladas; nesta vers
 
 - Imprimir **na posição de uso** (piso e nervuras para baixo, painel em pé). Sem suporte: não há partes penduradas.
 - Material PLA, camada de 0,2 mm, 2 paredes. Use **brim**: é uma peça grande e fina, e as nervuras tendem a descolar nos cantos da mesa.
-- Mesa de 300 x 300 mm (testado só o encaixe no papel: a peça tem 260,4 x 299 mm, o que dá 1 mm de sobra no comprimento).
+- Mesa de 300 x 300 mm: a peça tem 260,4 x 299 mm, o que deixa só 1 mm de sobra no comprimento (centralize na mesa).
 
 ## Como gerar o STL de novo
 
