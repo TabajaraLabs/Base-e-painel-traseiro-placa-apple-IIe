@@ -122,3 +122,7 @@ scripts/gera_conferencia_A3_v1.py  folha de conferência dos furos
 gabaritos/*.pdf                    as duas folhas A3, prontas para imprimir
 medicao/                           scan marcado, imagens e scripts de leitura
 ```
+
+## Licença
+
+Conteúdo original sob **CC BY‑NC 4.0**: uso livre, inclusive em outros projetos, **desde que citada a origem (Tabajara Labs)** e **sem fins comerciais**. Detalhes em [`LICENCA.md`](LICENCA.md); texto legal em `LICENSE`. Material de terceiros mantém as licenças originais.
